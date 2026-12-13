@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🌴 טיול משפחתי לתאילנד | 9.8 – 2.9.2026</title>
+<style>
+  :root {
+    color-scheme: light;
+    --surface-0: #f3f1ea;
+    --surface-1: #fcfcfb;
+    --text-primary: #0b0b0b;
+    --text-secondary: #52514e;
+    --text-muted: #7b7a75;
+    --accent: #1a3a5c;
+    --bkk: #2a78d6;
+    --cnx: #eb6834;
+    --hkt: #1baf7a;
+    --pty: #c2478d;
+    --good-bg: #e7f3e7; --good-ink: #1e6b1e;
+    --warn-bg: #fdf3dd; --warn-ink: #8a5a00;
+    --shabbat-bg: #eef2fb; --shabbat-border: #4a6fb5;
+    --card-shadow: 0 2px 10px rgba(0,0,0,0.07);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --surface-0: #121211;
+      --surface-1: #1a1a19;
+      --text-primary: #ffffff;
+      --text-secondary: #c3c2b7;
+      --text-muted: #93928b;
+      --accent: #8fb4d9;
+      --bkk: #3987e5;
+      --cnx: #d95926;
+      --hkt: #199e70;
+      --pty: #d868ac;
+      --good-bg: #17301a; --good-ink: #8fd48f;
+      --warn-bg: #33270e; --warn-ink: #ecc06a;
+      --shabbat-bg: #1b2233; --shabbat-border: #6a8cd0;
+      --card-shadow: 0 2px 10px rgba(0,0,0,0.4);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    direction: rtl;
+    margin: 0;
+    background: var(--surface-0);
+    color: var(--text-primary);
+    font-family: "Segoe UI", "Arial", sans-serif;
+    line-height: 1.7;
+    padding: 16px 12px 48px;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  header { text-align: center; padding: 26px 16px 18px; }
+  header h1 { margin: 0 0 4px; font-size: clamp(22px, 5vw, 32px); color: var(--accent); }
+  header .sub { color: var(--text-secondary); font-size: 15px; margin: 0; }
+  .done-pill {
+    display: inline-block;
+    margin-top: 12px;
+    background: var(--good-bg);
+    color: var(--good-ink);
+    border-radius: 999px;
+    padding: 6px 22px;
+    box-shadow: var(--card-shadow);
+    font-size: 15px;
+    font-weight: bold;
+  }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin: 18px 0; }
+  .tile { background: var(--surface-1); border-radius: 14px; padding: 14px 10px; text-align: center; box-shadow: var(--card-shadow); }
+  .tile .num { font-size: 28px; font-weight: 800; color: var(--text-primary); line-height: 1.2; }
+  .tile .lbl { font-size: 13px; color: var(--text-secondary); }
+  .card { background: var(--surface-1); border-radius: 14px; padding: 18px 20px; box-shadow: var(--card-shadow); margin: 14px 0; }
+  .card h2 { margin: 0 0 10px; font-size: 18px; color: var(--accent); }
+  .strip { display: flex; width: 100%; border-radius: 8px; overflow: hidden; margin: 8px 0 2px; direction: rtl; }
+  .seg { position: relative; height: 44px; }
+  .seg + .seg { margin-right: 2px; }
+  .seg span {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 700; color: #fff;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.45);
+    white-space: nowrap; overflow: hidden;
+  }
+  .strip-dates { display: flex; direction: rtl; font-size: 11px; color: var(--text-muted); }
+  .legend { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 13px; color: var(--text-secondary); }
+  .legend .key { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-left: 5px; vertical-align: -1px; }
+  .stage { border-right: 5px solid var(--stage-color, var(--accent)); }
+  .stage .dates { font-size: 13px; color: var(--text-muted); }
+  .stage h2 { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 2px 12px; }
+  .badge.good { background: var(--good-bg); color: var(--good-ink); }
+  .badge.warn { background: var(--warn-bg); color: var(--warn-ink); }
+  .stage ul { margin: 8px 0 0; padding: 0 18px 0 0; }
+  .stage li { margin-bottom: 5px; font-size: 14.5px; }
+  .hotel { font-size: 14.5px; color: var(--text-secondary); margin: 4px 0 0; }
+  .hotel b { color: var(--text-primary); }
+  .shabbat-box { background: var(--shabbat-bg); border-right: 4px solid var(--shabbat-border); border-radius: 10px; padding: 8px 14px; margin-top: 10px; font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { padding: 7px 10px; text-align: right; border-bottom: 1px solid rgba(128,128,128,0.25); vertical-align: top; }
+  th { color: var(--text-secondary); font-weight: 600; font-size: 12.5px; }
+  .en { direction: ltr; unicode-bidi: embed; font-family: "Consolas", monospace; font-size: 0.95em; }
+  .foot { text-align: center; color: var(--text-muted); font-size: 12px; margin-top: 24px; }
+  .kosher li { font-size: 14px; margin-bottom: 4px; }
+  @media (max-width: 480px) {
+    .seg span { font-size: 10px; }
+    .card { padding: 14px 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>🌴 טיול משפחתי לתאילנד</h1>
+    <p class="sub">9.8 – 2.9.2026 · משפחה בת 6 נפשות (4 מבוגרים ו-2 ילדים)</p>
+    <div class="done-pill">✓ הטיול הושלם בהצלחה!</div>
+  </header>
+
+  <div class="tiles">
+    <div class="tile"><div class="num">24</div><div class="lbl">ימי טיול</div></div>
+    <div class="tile"><div class="num">4</div><div class="lbl">יעדים</div></div>
+    <div class="tile"><div class="num">3</div><div class="lbl">שבתות ליד חב"ד</div></div>
+    <div class="tile"><div class="num">6</div><div class="lbl">מטיילים</div></div>
+  </div>
+
+  <div class="card">
+    <h2>מפת הטיול — לילה אחרי לילה</h2>
+    <div class="strip" aria-label="חלוקת לילות הטיול לפי יעד">
+      <div class="seg" style="flex:4; background: var(--bkk);"><span>בנגקוק · 4</span></div>
+      <div class="seg" style="flex:7; background: var(--cnx);"><span>צ'יאנג מאי · 7</span></div>
+      <div class="seg" style="flex:9; background: var(--hkt);"><span>פוקט · 9</span></div>
+      <div class="seg" style="flex:2; background: var(--pty);"><span>פאטאיה · 2</span></div>
+    </div>
+    <div class="strip-dates">
+      <div style="flex:4;">10–14.8</div>
+      <div style="flex:7;">14–21.8</div>
+      <div style="flex:9;">21–30.8</div>
+      <div style="flex:2;">30.8–1.9</div>
+    </div>
+    <div class="legend">
+      <span><span class="key" style="background: var(--bkk);"></span>בנגקוק</span>
+      <span><span class="key" style="background: var(--cnx);"></span>צ'יאנג מאי</span>
+      <span><span class="key" style="background: var(--hkt);"></span>פוקט</span>
+      <span><span class="key" style="background: var(--pty);"></span>פאטאיה</span>
+    </div>
+    <p class="hotel" style="margin-top:8px;">קראבי נשקלה בתכנון המקורי אבל ירדה — נשארנו בפוקט לכל התקופה, ועשינו את איי הונג כטיול יום משם. בסיום שינינו תכנון ועברנו לפאטאיה במקום לחזור לבנגקוק.</p>
+  </div>
+
+  <div class="card">
+    <h2>✈ הטיסות הבינלאומיות (Flydubai)</h2>
+    <table>
+      <tr><th></th><th>טיסה</th><th>יציאה</th><th>נחיתה</th></tr>
+      <tr><td rowspan="2"><b>הלוך</b></td><td class="en">FZ 1636</td><td>ראשון 9.8 · 11:40 תל אביב</td><td>16:25 דובאי</td></tr>
+      <tr><td class="en">FZ 1345</td><td>שני 10.8 · 01:35 דובאי</td><td>11:25 בנגקוק (דון מואנג)</td></tr>
+      <tr><td rowspan="2"><b>חזור</b></td><td class="en">FZ 1584</td><td>שלישי 1.9 · 23:50 בנגקוק (דון מואנג, T1)</td><td>03:25 דובאי</td></tr>
+      <tr><td class="en">FZ 1073</td><td>רביעי 2.9 · 06:20 דובאי</td><td>08:45 תל אביב 🇮🇱</td></tr>
+    </table>
+    <p class="hotel">🌆 טיפ שווה שיתוף: בקונקשן הארוך בדובאי (כ-9 שעות בהלוך) יצאנו לערב בעיר — דובאי מול, מופע המזרקות וארוחת ערב — וחזרנו לשדה בנוחות לפני ההמשך.</p>
+    <p class="hotel">🧳 נחתנו והמראנו בטרמינל 3 בדובאי · יש אחסון תיקים 24/7 בקומת ההגעות אם רוצים לצאת בלי לגרור מזוודות.</p>
+  </div>
+
+  <div class="card">
+    <h2>✈ טיסות הפנים בתאילנד</h2>
+    <table>
+      <tr><th></th><th>טיסה</th><th>יציאה</th><th>נחיתה</th></tr>
+      <tr><td><b>בנגקוק ← צ'יאנג מאי</b></td><td class="en">VietJet VZ102</td><td>שישי 14.8 · 09:55 סוברנבהומי (BKK)</td><td>11:20 צ'יאנג מאי (CNX)</td></tr>
+      <tr><td><b>צ'יאנג מאי ← פוקט</b></td><td class="en">VietJet VZ414</td><td>שישי 21.8 · 10:55 צ'יאנג מאי (CNX)</td><td>13:05 פוקט (HKT)</td></tr>
+      <tr><td><b>פוקט ← בנגקוק</b></td><td class="en">VietJet</td><td>11:30 פוקט (HKT)</td><td>13:00 בנגקוק (BKK)</td></tr>
+    </table>
+    <p class="hotel">💡 טיפ: בנגקוק יש שני שדות — נחיתת הבינ"ל הייתה בדון מואנג (DMK), אבל טיסות הפנים הפנימיות (VietJet) יוצאות/נוחתות בסוברנבהומי (BKK). כדאי לתכנן זמן נסיעה בהתאם ולא להניח ששני השדות זהים.</p>
+  </div>
+
+  <div class="card stage" style="--stage-color: var(--bkk);">
+    <h2>1 · בנגקוק <span class="badge good">✓ הושלם</span></h2>
+    <div class="dates">שני 10.8 – שישי 14.8 · 4 לילות</div>
+    <p class="hotel">🏨 דירת מלון עם מטבחון באזור סוקומווית — נוח להליכה לאוכל כשר</p>
+    <ul>
+      <li>🌊 סיאם אמייזינג פארק (פארק מים + שעשועים)</li>
+      <li>🎨 צ'יינה טאון + טאלאט נוי + שייט קצר על הצ'או פראיה</li>
+      <li>🌆 מהאנקורן סקייווק — רצפת זכוכית בקומה 78</li>
+      <li>🐠 סי לייף אושן וורלד</li>
+    </ul>
+  </div>
+
+  <div class="card stage" style="--stage-color: var(--cnx);">
+    <h2>2 · צ'יאנג מאי <span class="badge good">✓ הושלם</span></h2>
+    <div class="dates">שישי 14.8 – שישי 21.8 · 7 לילות</div>
+    <p class="hotel">🏡 דירה עם בריכה, ג'קוזי וסאונה — אזור צ'אנג קלאן, קרוב לנייט בזאר</p>
+    <ul>
+      <li>🎋🐘💦 שיט במבוק + חוות טיפולית לפילים (בלי רכיבה) + מפלים דביקים</li>
+      <li>🏊 גראנד קניון — פארק מים צף</li>
+      <li>🐯🌳🏍️ Tiger Kingdom (מפגשי נמרים) + זיפליין + טרקטורונים</li>
+      <li>🚶 מסלול הליכה בעיר העתיקה + מוזיאון האשליות (Art in Paradise)</li>
+      <li>🏔 דוי אינתנון — ההר הגבוה בתאילנד, יום שלם</li>
+    </ul>
+    <div class="shabbat-box">🕯 שבת ראשונה — קבלת שבת וסעודה במלון באזור, תפילה וארוחת צהריים בבית חב"ד</div>
+  </div>
+
+  <div class="card stage" style="--stage-color: var(--hkt);">
+    <h2>3 · פוקט <span class="badge good">✓ הושלם</span></h2>
+    <div class="dates">שישי 21.8 – ראשון 30.8</div>
+    <p class="hotel">🏨 חוף קארון — סוויטת משפחה עם ג'קוזי על הגג, ואחר כך מעבר למלון חוף נוסף בדרום האי לשתי הלילות האחרונות</p>
+    <ul>
+      <li>🚤🏝 סיור איי ג'יימס בונד + מפרץ פאנג נגה + איי הונג (יום שלם)</li>
+      <li>🌊 פארק המים אנדמנדה</li>
+      <li>🌅🐬 תצפית Khao Rang + Dolphin Bay Phuket</li>
+      <li>🏛️🚶 טיול ערב בעיר העתיקה של פוקט (Old Phuket Town)</li>
+      <li>🐠 שייט לראצ'ה + אי קורל</li>
+      <li>🌅☕ מסלול 3 תצפיות דרום האי (Karon View Point ← Windmill Viewpoint ← Promthep Cape) + חוף Ya Nui</li>
+      <li>🐠 Aquaria Phuket — אקווריום בקניון סנטרל</li>
+      <li>🧘 הבודהה הגדול</li>
+    </ul>
+    <div class="shabbat-box">🕯 שתי שבתות בפוקט — עם חב"ד פאטונג (מסעדה בשרית + פיצרייה, יש גם משלוחים למלון)</div>
+  </div>
+
+  <div class="card stage" style="--stage-color: var(--pty);">
+    <h2>4 · פאטאיה — סיום <span class="badge good">✓ הושלם</span></h2>
+    <div class="dates">ראשון 30.8 – שלישי 1.9 · 2 לילות</div>
+    <p class="hotel">🏨 מלון עם פארק מים פרטי במתחם — הוספנו את פאטאיה בסוף במקום לחזור ישר לבנגקוק, בתור סיום נעים לטיול</p>
+    <ul>
+      <li>🌊 פארק המים של המלון עצמו</li>
+      <li>📋 <a href="https://assafbr1.github.io/thailand-trip/pattaya.html" style="color:inherit; text-decoration:underline;">30 אפשרויות לפעילויות בפאטאיה — רשימה מלאה</a></li>
+    </ul>
+    <p class="hotel" style="color:var(--warn-ink); font-weight:600;">💡 טיפ: הנסיעה מפאטאיה לשדה דון מואנג לטיסה הבינלאומית לוקחת כשעתיים — חשוב לצאת מהמלון מוקדם מספיק בהתחשב בפקקים.</p>
+  </div>
+
+  <div class="card kosher">
+    <h2>🍴 איפה אכלנו כשר</h2>
+    <ul>
+      <li><b>בנגקוק:</b> JCafe (חלבי) + JDeli (בשרי) — קניון מיל מאל, סוקומווית סוי 20 · חב"ד קאו סאן</li>
+      <li><b>צ'יאנג מאי:</b> מסעדת חב"ד — צ'אנג קלאן, יש גם משלוחים</li>
+      <li><b>פוקט:</b> חב"ד פאטונג — מסעדה בשרית + פיצרייה, גם משלוחים למלון</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🧳 טיפים למזוודה</h2>
+    <ul>
+      <li>☔ אוגוסט = עונת גשמים: מעיל גשם דק / פונצ'ו לכל אחד, כיסוי לתיק</li>
+      <li>👕 בגדים קלים + בגד ים ×2 · כפכפים וסנדלי מים</li>
+      <li>🧴 קרם הגנה, דוחה יתושים, כובעים</li>
+      <li>🙏 למקדשים: ברכיים וכתפיים מכוסות</li>
+      <li>💊 תיק תרופות משפחתי קטן + ביטוח נסיעות</li>
+    </ul>
+  </div>
+
+  <p class="foot">דף סיכום טיול, מוכן לשיתוף 💙</p>
+
+</div>
+</body>
+</html>
